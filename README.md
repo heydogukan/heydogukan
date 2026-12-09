@@ -10,11 +10,11 @@ I enjoy working close to the system - understanding how things work, identifying
 
 | Category | Technologies |
 | --- | --- |
-| **Languages** | ![JavaScript](assets/skills/javascript.png) ![PHP](assets/skills/php.png) ![Python](assets/skills/python.png) ![C++](assets/skills/cpp.png) ![C#](assets/skills/csharp.png) |
-| **Frameworks** | ![React.js](assets/skills/react.png) ![Next.js](assets/skills/nextdotjs.png) ![Astro](assets/skills/astro.png) ![Node.js](assets/skills/nodedotjs.png) |
-| **Infrastructure** | ![Linux](assets/skills/linux.png) ![Docker](assets/skills/docker.png) ![Cloudflare](assets/skills/cloudflare.png) ![AWS](assets/skills/aws.png) |
-| **Networking & Security** | ![MikroTik](assets/skills/mikrotik.png) ![FortiGate](assets/skills/fortinet.png) ![XDP/eBPF](assets/skills/ebpf.png) ![Acunetix](assets/skills/acunetix.png) |
-| **Frontend Tools** | ![Bootstrap 5](assets/skills/bootstrap.png) ![Tailwind CSS](assets/skills/tailwindcss.png) ![jQuery](assets/skills/jquery.png) |
+| **Languages** | <img src="assets/skills/javascript.png" width="86" height="20" alt="JavaScript" /> <img src="assets/skills/php.png" width="51" height="20" alt="PHP" /> <img src="assets/skills/python.png" width="68" height="20" alt="Python" /> <img src="assets/skills/cpp.png" width="55" height="20" alt="C++" /> <img src="assets/skills/csharp.png" width="46" height="20" alt="C#" /> |
+| **Frameworks** | <img src="assets/skills/react.png" width="74" height="20" alt="React.js" /> <img src="assets/skills/nextdotjs.png" width="69" height="20" alt="Next.js" /> <img src="assets/skills/astro.png" width="58" height="20" alt="Astro" /> <img src="assets/skills/nodedotjs.png" width="71" height="20" alt="Node.js" /> |
+| **Infrastructure** | <img src="assets/skills/linux.png" width="59" height="20" alt="Linux" /> <img src="assets/skills/docker.png" width="68" height="20" alt="Docker" /> <img src="assets/skills/cloudflare.png" width="85" height="20" alt="Cloudflare" /> <img src="assets/skills/aws.png" width="55" height="20" alt="AWS" /> |
+| **Networking & Security** | <img src="assets/skills/mikrotik.png" width="76" height="20" alt="MikroTik" /> <img src="assets/skills/fortinet.png" width="80" height="20" alt="FortiGate" /> <img src="assets/skills/ebpf.png" width="84" height="20" alt="XDP/eBPF" /> <img src="assets/skills/acunetix.png" width="77" height="20" alt="Acunetix" /> |
+| **Frontend Tools** | <img src="assets/skills/bootstrap.png" width="94" height="20" alt="Bootstrap 5" /> <img src="assets/skills/tailwindcss.png" width="100" height="20" alt="Tailwind CSS" /> <img src="assets/skills/jquery.png" width="67" height="20" alt="jQuery" /> |
 
 ### Selected Work
 
