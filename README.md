@@ -1,10 +1,10 @@
-# Hi, I'm DoÄŸukan
+# Hi, I'm Doğukan
 
 I develop modern web applications and desktop software, while exploring the systems and technologies that power them. My interests extend across Linux infrastructure, networking, game server technologies, and cybersecurity.
 
 I enjoy working close to the system - understanding how things work, identifying limitations, and building practical solutions with performance, security, and efficiency in mind.
 
-[Website](https://dogukan.xyz/) Â· [Writing](https://dogukan.xyz/blog) Â· [Contact](https://dogukan.xyz/contact)
+[Website](https://dogukan.xyz/) - [Writing](https://dogukan.xyz/blog) - [Contact](https://dogukan.xyz/contact)
 
 ### Skills
 
@@ -26,4 +26,4 @@ I enjoy working close to the system - understanding how things work, identifying
 
 - Website: [dogukan.xyz](https://dogukan.xyz/)
 - Email: [contact@dogukan.xyz](mailto:contact@dogukan.xyz)
-- Location: Bursa, TÃ¼rkiye
+- Location: Bursa, Türkiye
