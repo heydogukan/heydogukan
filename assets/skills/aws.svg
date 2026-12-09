@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="AWS">
+  <path fill="#232F3E" d="M14 25a11 11 0 0 1 11-11h78a11 11 0 0 1 11 11v60a11 11 0 0 1-11 11H25a11 11 0 0 1-11-11V25Z"/>
+  <path fill="#FF9900" d="M64 31 91 46v31L64 93 37 77V46l27-15Zm0 8L44 50v23l20 12 20-12V50L64 39Z"/>
+  <path fill="#FF9900" d="M35 103c20 11 44 11 64 0 3-2 6 2 3 5-18 16-49 17-69 3-4-3-2-10 2-8Zm65 0 10-3-4 10-6-7Z"/>
+</svg>
