@@ -25,5 +25,5 @@ I enjoy working close to the system - understanding how things work, identifying
 ### Elsewhere
 
 - Website: [dogukan.xyz](https://dogukan.xyz/)
-- Email: [contact@dogukan.xyz](mailto:contact@dogukan.xyz)
+- Email: [hey@dogukan.xyz](mailto:hey@dogukan.xyz)
 - Location: Bursa, Türkiye
