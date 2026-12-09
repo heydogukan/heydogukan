@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="XDP and eBPF">
+  <path d="M23 33h82M23 64h82M23 95h82" fill="none" stroke="#a1a1aa" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="44" cy="33" r="12" fill="#111111" stroke="#4ade80" stroke-width="7"/>
+  <circle cx="84" cy="64" r="12" fill="#111111" stroke="#4ade80" stroke-width="7"/>
+  <circle cx="55" cy="95" r="12" fill="#111111" stroke="#4ade80" stroke-width="7"/>
+</svg>
